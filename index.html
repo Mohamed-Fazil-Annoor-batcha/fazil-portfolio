@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Fazil Annoor Batcha — AI & Software Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="University placement portfolio of Mohamed Fazil Annoor Batcha, B.Tech CSE (2028) at B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai. AI, Generative AI (RAG), FastAPI, Python, and Full-Stack Engineering."
+  />
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Mohamed Fazil home">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-text">
+          <strong>Mohamed Fazil</strong>
+          <small>AI &amp; Software Eng.</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#flagship" class="nav-link">Flagship Demo</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-outline print-btn" id="print-resume-btn" title="Print or save placement portfolio as PDF">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Print PDF</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open for Internships &amp; Placement Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Mohamed Fazil<br />
+            <span class="hero-surname">Annoor Batcha</span>
+          </h1>
+
+          <p class="hero-role">
+            Aspiring <strong>AI &amp; Software Engineer</strong> · B.Tech Computer Science &amp; Engineering (2028)
+          </p>
+
+          <p class="hero-lead">
+            I design scalable Python backends, FastAPI services, relational databases, and Generative AI systems powered by LLMs and Retrieval-Augmented Generation (RAG) — turning structured data and unstructured documents into reliable software.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#flagship" class="btn btn-primary">
+              <span>Explore Live Flagship Demo</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-outline">View All Projects</a>
+            <a
+              href="https://www.linkedin.com/in/mohamedfazilannoorbatcha"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span>LinkedIn</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-facts" aria-label="Quick profile facts">
+            <div>
+              <dt>Institution</dt>
+              <dd>B.S. Abdur Rahman Crescent Institute, Chennai</dd>
+            </div>
+            <div>
+              <dt>CGPA</dt>
+              <dd>7.5 / 10.0</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Chennai, Tamil Nadu, India</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Hero Technical Architecture Snapshot Card -->
+        <aside class="hero-card reveal" aria-label="Engineering focus summary">
+          <div class="hero-card-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-label">niche_profile.py</span>
+            <span class="badge badge-emerald">Placement Ready</span>
+          </div>
+
+          <div class="hero-card-body">
+            <div class="code-snippet mono" aria-hidden="true">
+              <div class="code-line"><span class="tok-kw">class</span> <span class="tok-cls">EngineerProfile</span>:</div>
+              <div class="code-line indent-1">name = <span class="tok-str">"Mohamed Fazil Annoor Batcha"</span></div>
+              <div class="code-line indent-1">niche = <span class="tok-str">"AI / RAG &amp; Backend Engineering"</span></div>
+              <div class="code-line indent-1">core_stack = [</div>
+              <div class="code-line indent-2"><span class="tok-str">"Python"</span>, <span class="tok-str">"FastAPI"</span>, <span class="tok-str">"PostgreSQL"</span>,</div>
+              <div class="code-line indent-2"><span class="tok-str">"LLMs"</span>, <span class="tok-str">"RAG"</span>, <span class="tok-str">"Vector DBs"</span>,</div>
+              <div class="code-line indent-2"><span class="tok-str">"Scikit-learn"</span>, <span class="tok-str">"JavaScript"</span></div>
+              <div class="code-line indent-1">]</div>
+              <div class="code-line indent-1">verified_certs = <span class="tok-num">3</span>  <span class="tok-cmt"># IBM · Packt · BITS Pilani</span></div>
+              <div class="code-line indent-1">degree = <span class="tok-str">"B.Tech CSE (Expected 2028)"</span></div>
+            </div>
+
+            <!-- Pipeline mini diagram -->
+            <div class="pipeline-strip" aria-label="Specialization architecture">
+              <div class="pipe-node">
+                <span class="pipe-step">01</span>
+                <strong>Ingest &amp; Hash</strong>
+                <small>SHA-256 · PDF/Text</small>
+              </div>
+              <span class="pipe-arrow" aria-hidden="true">→</span>
+              <div class="pipe-node">
+                <span class="pipe-step">02</span>
+                <strong>Embed &amp; Retrieve</strong>
+                <small>Vectors · Cosine</small>
+              </div>
+              <span class="pipe-arrow" aria-hidden="true">→</span>
+              <div class="pipe-node">
+                <span class="pipe-step">03</span>
+                <strong>LLM &amp; FastAPI</strong>
+                <small>Grounded REST API</small>
+              </div>
+            </div>
+
+            <div class="hero-card-metrics">
+              <div class="metric-tile">
+                <span class="metric-value">3</span>
+                <span class="metric-label">Resume Projects</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">1</span>
+                <span class="metric-label">Live Capstone Lab</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">3</span>
+                <span class="metric-label">Verified Coursera</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Placement Snapshot / About + Education + Internship -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 · Profile Overview</span>
+          <h2>Academic foundation, internship &amp; engineering focus</h2>
+          <p class="section-sub">
+            Grounded in Computer Science fundamentals (DSA, OOP, DBMS, OS, Networks) and focused on building practical Generative AI and backend systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <div class="card-kicker">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Education</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+            <p class="card-meta">B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai</p>
+            <div class="chip-row">
+              <span class="chip chip-accent">Expected 2028</span>
+              <span class="chip">CGPA: 7.5 / 10.0</span>
+            </div>
+            <p class="card-copy">
+              Core coursework spans Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Computer Networks.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-kicker">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              <span>Internship</span>
+            </div>
+            <h3>Livewire, Thanjavur</h3>
+            <p class="card-meta">Software / Python Development Intern · July 2026</p>
+            <div class="chip-row">
+              <span class="chip chip-accent">July 2026</span>
+              <span class="chip">Python</span>
+              <span class="chip">EdTech Platform</span>
+            </div>
+            <p class="card-copy">
+              Developed a <strong>Personalized Learning Platform using Python</strong>, applying backend design, quiz evaluation logic, and adaptive recommendations to improve learner outcomes.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-kicker">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              <span>Languages &amp; Collaboration</span>
+            </div>
+            <h3>Ready for cross-functional engineering teams</h3>
+            <p class="card-meta">Effective communicator &amp; continuous learner</p>
+            <div class="lang-list">
+              <div class="lang-item">
+                <span>Tamil</span>
+                <span class="badge">Native · Fluent</span>
+              </div>
+              <div class="lang-item">
+                <span>English</span>
+                <span class="badge">Fluent</span>
+              </div>
+            </div>
+            <p class="card-copy">
+              Strong foundation in problem solving, logical thinking, debugging, team collaboration, and technical communication.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Niche Capstone Interactive Lab -->
+    <section class="section" id="flagship">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow-row">
+            <span class="eyebrow">02 · Featured Flagship Project</span>
+            <span class="badge badge-indigo">Built for AI · RAG · Security Niche</span>
+          </div>
+          <h2>SecureRAG — Zero-Trust Document Intelligence &amp; Learning Studio</h2>
+          <p class="section-sub">
+            The centerpiece capstone uniting my exact profile: <strong>RAG &amp; LLMs</strong> (Resume Projects), <strong>Machine Learning</strong> (IBM Certificate), <strong>Cryptography &amp; Integrity Hashing</strong> (Packt Certificate), and <strong>Interactive Web Engineering</strong> (BITS Pilani Certificate). Test every module live below.
+          </p>
+        </div>
+
+        <div class="lab-shell reveal">
+          <!-- Lab Header & Tabs -->
+          <div class="lab-topbar">
+            <div class="lab-tabs" role="tablist" aria-label="Interactive flagship demo modules">
+              <button
+                type="button"
+                role="tab"
+                id="tab-rag"
+                class="lab-tab active"
+                aria-selected="true"
+                aria-controls="panel-rag"
+                data-tab="rag"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <circle cx="11.5" cy="14.5" r="2.5"></circle>
+                  <line x1="13.5" y1="16.5" x2="16" y2="19"></line>
+                </svg>
+                <span>1. SecureRAG Engine</span>
+              </button>
+
+              <button
+                type="button"
+                role="tab"
+                id="tab-quiz"
+                class="lab-tab"
+                aria-selected="false"
+                aria-controls="panel-quiz"
+                data-tab="quiz"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 11l3 3L22 4"></path>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+                <span>2. Adaptive Quiz Recommender</span>
+              </button>
+
+              <button
+                type="button"
+                role="tab"
+                id="tab-ml"
+                class="lab-tab"
+                aria-selected="false"
+                aria-controls="panel-ml"
+                data-tab="ml"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+                <span>3. ML Model Evaluator</span>
+              </button>
+            </div>
+
+            <div class="lab-note">
+              <span class="dot-live" aria-hidden="true"></span>
+              <span>Local browser runtime · Real SHA-256 &amp; TF-IDF cosine math</span>
+            </div>
+          </div>
+
+          <!-- Panel 1: SecureRAG Engine -->
+          <div id="panel-rag" role="tabpanel" aria-labelledby="tab-rag" class="lab-panel active">
+            <div class="rag-layout">
+              <!-- Left: Document ingestion & parameters -->
+              <div class="rag-sidebar">
+                <div class="field-group">
+                  <label class="field-label" for="doc-preset">Knowledge Base Source</label>
+                  <select id="doc-preset" class="input">
+                    <option value="resume">Mohamed Fazil's Resume &amp; Credentials</option>
+                    <option value="rag">RAG &amp; FastAPI Architecture Notes</option>
+                    <option value="security">Network Security &amp; Cryptography Notes</option>
+                    <option value="custom">Custom Text / Uploaded File</option>
+                  </select>
+                </div>
+
+                <div class="upload-row">
+                  <label class="btn btn-sm btn-outline file-label" for="doc-file-input">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Load .txt / .md file</span>
+                  </label>
+                  <input type="file" id="doc-file-input" accept=".txt,.md,.csv,.json" class="sr-only" />
+                  <span class="muted-xs" id="file-status">Using built-in corpus</span>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="doc-content">
+                    <span>Document Corpus</span>
+                    <span class="mono muted-xs" id="doc-char-count">0 chars</span>
+                  </label>
+                  <textarea id="doc-content" class="input textarea mono" rows="7" spellcheck="false"></textarea>
+                </div>
+
+                <div class="param-grid">
+                  <div class="field-group">
+                    <label class="field-label" for="chunk-size">
+                      <span>Chunk Size</span>
+                      <span class="mono" id="chunk-size-val">260</span>
+                    </label>
+                    <input type="range" id="chunk-size" min="140" max="420" step="20" value="260" />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="chunk-overlap">
+                      <span>Overlap</span>
+                      <span class="mono" id="chunk-overlap-val">40</span>
+                    </label>
+                    <input type="range" id="chunk-overlap" min="0" max="100" step="10" value="40" />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="top-k">
+                      <span>Top-K</span>
+                      <span class="mono" id="top-k-val">3</span>
+                    </label>
+                    <input type="range" id="top-k" min="1" max="5" step="1" value="3" />
+                  </div>
+                </div>
+
+                <!-- Real SHA-256 Integrity Box -->
+                <div class="integrity-box">
+                  <div class="integrity-head">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    <span>Document SHA-256 Integrity Digest</span>
+                  </div>
+                  <code id="doc-sha256" class="sha-code">Computing hash...</code>
+                  <div class="integrity-stats">
+                    <span><strong id="stat-chunks">0</strong> chunks</span>
+                    <span><strong id="stat-vocab">0</strong> vocab terms</span>
+                    <span><strong id="stat-latency">0.0</strong> ms</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Query, Retrieved Chunks, Synthesis & API preview -->
+              <div class="rag-main">
+                <form id="rag-query-form" class="query-bar">
+                  <label for="rag-query" class="sr-only">Ask a question about the indexed document</label>
+                  <input
+                    type="text"
+                    id="rag-query"
+                    class="input query-input"
+                    placeholder="Ask anything about the document (e.g., What RAG & backend skills does Fazil have?)"
+                    value="What are Fazil's AI projects, internship, and certificates?"
+                  />
+                  <button type="submit" class="btn btn-primary">
+                    <span>Retrieve &amp; Answer</span>
+                  </button>
+                </form>
+
+                <div class="sample-prompts" id="sample-prompts" aria-label="Suggested queries"></div>
+
+                <!-- Grounded Answer Card -->
+                <div class="answer-card" aria-live="polite">
+                  <div class="answer-head">
+                    <span class="badge badge-emerald">Grounded Extractive Answer</span>
+                    <span class="mono muted-xs" id="answer-meta">0 citations</span>
+                  </div>
+                  <p id="rag-answer-text" class="answer-text"></p>
+                </div>
+
+                <!-- Retrieved Vector Chunks -->
+                <div class="chunks-section">
+                  <div class="chunks-head">
+                    <h4>Top Ranked Context Chunks (TF-IDF Cosine Similarity)</h4>
+                    <span class="mono muted-xs">Query → Vector → Score</span>
+                  </div>
+                  <div id="rag-chunks-list" class="chunks-list"></div>
+                </div>
+
+                <!-- Collapsible FastAPI Payload Preview -->
+                <details class="api-preview">
+                  <summary>View equivalent FastAPI + PostgreSQL/pgvector REST payload</summary>
+                  <pre class="mono api-code" id="rag-api-json"></pre>
+                </details>
+              </div>
+            </div>
+
+            <div class="lab-footer-note">
+              <strong>Transparency note:</strong> Chunking, SHA-256 hashing, TF-IDF vectorization, and cosine similarity execute live in your browser to demonstrate core RAG architecture offline without requiring external LLM API keys. In production deployment, this frontend pairs with a Python FastAPI backend, dense embeddings, and PostgreSQL + pgvector.
+            </div>
+          </div>
+
+          <!-- Panel 2: Adaptive Quiz & YouTube Learning Recommender -->
+          <div id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" class="lab-panel" hidden>
+            <div class="quiz-layout">
+              <div class="quiz-col">
+                <div class="quiz-head">
+                  <div>
+                    <h3>Diagnostic Skill Check</h3>
+                    <p class="muted-sm">Modeled after my <strong>AI-Powered Personalized Learning Platform</strong> (Livewire Internship, July 2026). Answer 5 quick questions to generate a targeted study roadmap.</p>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-outline" id="quiz-reset-btn">Reset Quiz</button>
+                </div>
+
+                <div id="quiz-questions" class="quiz-questions"></div>
+
+                <div class="quiz-submit-row">
+                  <button type="button" class="btn btn-primary" id="quiz-evaluate-btn">Analyze Performance &amp; Recommend Videos</button>
+                  <span class="muted-xs" id="quiz-progress-label">0 / 5 answered</span>
+                </div>
+              </div>
+
+              <div class="quiz-results-col" aria-live="polite">
+                <div class="results-card">
+                  <div class="results-head">
+                    <h4>Topic Mastery Profile</h4>
+                    <span class="badge" id="quiz-score-badge">Awaiting submission</span>
+                  </div>
+                  <div id="quiz-mastery-chart" class="mastery-chart"></div>
+                </div>
+
+                <div class="results-card">
+                  <div class="results-head">
+                    <h4>Personalized Video Recommendations</h4>
+                    <span class="mono muted-xs">YouTube Search</span>
+                  </div>
+                  <div id="quiz-recommendations" class="recs-list">
+                    <p class="muted-sm">Complete the diagnostic quiz and click <strong>Analyze Performance</strong> to generate topic-specific study links.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: ML Model Comparison Workbench -->
+          <div id="panel-ml" role="tabpanel" aria-labelledby="tab-ml" class="lab-panel" hidden>
+            <div class="ml-layout">
+              <div class="ml-controls">
+                <div>
+                  <h3>Supervised Algorithm Comparison</h3>
+                  <p class="muted-sm">
+                    Interactive view inspired by my <strong>Machine Learning-Based Prediction System</strong> and IBM ML with Python certification. Select a task scenario and evaluation metric.
+                  </p>
+                </div>
+
+                <div class="ml-control-row">
+                  <div class="field-group">
+                    <label class="field-label" for="ml-dataset">Problem Scenario (Illustrative)</label>
+                    <select id="ml-dataset" class="input">
+                      <option value="churn">Student Dropout / Retention Classification</option>
+                      <option value="placement">Placement Readiness Binary Prediction</option>
+                      <option value="fraud">Anomalous Request Detection (Imbalanced)</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="ml-metric">Primary Metric</label>
+                    <select id="ml-metric" class="input">
+                      <option value="f1">F1-Score (Balanced)</option>
+                      <option value="accuracy">Accuracy</option>
+                      <option value="precision">Precision</option>
+                      <option value="recall">Recall</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="metric-explainer" id="ml-explainer"></div>
+
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Model</th>
+                        <th>Accuracy</th>
+                        <th>Precision</th>
+                        <th>Recall</th>
+                        <th>F1-Score</th>
+                      </tr>
+                    </thead>
+                    <tbody id="ml-table-body"></tbody>
+                  </table>
+                </div>
+                <p class="muted-xs">
+                  * Note: Values above are illustrative reference benchmarks created for interactive comparison of metric trade-offs (e.g., why Recall/F1 matter over raw Accuracy on imbalanced classes).
+                </p>
+              </div>
+
+              <div class="ml-chart-panel">
+                <div class="results-card full-h">
+                  <div class="results-head">
+                    <h4 id="ml-chart-title">F1-Score Comparison</h4>
+                    <span class="badge badge-indigo" id="ml-best-badge">Best Model</span>
+                  </div>
+                  <div id="ml-svg-chart" class="svg-chart-wrap" aria-label="ML model comparison bar chart"></div>
+                  <div class="ml-takeaway" id="ml-takeaway"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Resume Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">03 · Resume Projects</span>
+            <h2>Systems I have built</h2>
+            <p class="section-sub">
+              Every project below is grounded in my resume and academic work. Select any project to inspect its architecture flow and engineering breakdown.
+            </p>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter projects by domain">
+            <button type="button" class="filter-pill active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-pill" data-filter="rag">GenAI &amp; RAG</button>
+            <button type="button" class="filter-pill" data-filter="fullstack">Full-Stack</button>
+            <button type="button" class="filter-pill" data-filter="ml">Machine Learning</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Key Competencies & Tech Stack -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 · Key Competencies</span>
+          <h2>Technical stack &amp; core CS strengths</h2>
+          <p class="section-sub">
+            Structured across backend engineering, generative AI &amp; ML, databases, tooling, and core computer science fundamentals.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                  <path d="M6 14a6 6 0 0 0 12 0"></path>
+                  <line x1="12" y1="20" x2="12" y2="22"></line>
+                  <line x1="8" y1="22" x2="16" y2="22"></line>
+                </svg>
+              </span>
+              <h3>Generative AI &amp; Machine Learning</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tag tag-strong">LLMs</span>
+              <span class="tag tag-strong">RAG</span>
+              <span class="tag tag-strong">Embeddings</span>
+              <span class="tag">Vector Databases</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">AI APIs</span>
+              <span class="tag">Supervised &amp; Unsupervised Learning</span>
+              <span class="tag">Regression &amp; Classification</span>
+              <span class="tag">Decision Trees</span>
+              <span class="tag">Random Forests</span>
+              <span class="tag">Data Preprocessing</span>
+              <span class="tag">Model Training &amp; Evaluation</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>Languages, Backend &amp; Web</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tag tag-strong">Python</span>
+              <span class="tag tag-strong">FastAPI</span>
+              <span class="tag tag-strong">REST APIs</span>
+              <span class="tag">Java</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Scikit-learn</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <h3>Databases, DevOps &amp; Tooling</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tag tag-strong">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Docker</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">SHA-256 / Web Crypto</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon icon-amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </span>
+              <h3>CS Fundamentals &amp; Workstyle</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="tag tag-strong">Data Structures &amp; Algorithms</span>
+              <span class="tag">OOP</span>
+              <span class="tag">DBMS</span>
+              <span class="tag">Operating Systems</span>
+              <span class="tag">Computer Networks</span>
+              <span class="tag">Network Security</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Logical Thinking</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Team Collaboration</span>
+              <span class="tag">Technical Communication</span>
+              <span class="tag">Continuous Learning</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Course Certificates Section -->
+    <section class="section section-alt" id="certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 · Verified Credentials</span>
+          <h2>Course Certificates</h2>
+          <p class="section-sub">
+            Three Coursera-verified course certificates earned on <strong>Nov 1, 2026</strong>, directly backing my Machine Learning, Security, and Web Engineering capabilities. Every credential link resolves to Coursera's official verification page.
+          </p>
+        </div>
+
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact / Placement CTA Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">06 · Get in Touch</span>
+            <h2>Let's connect for internships &amp; placement roles</h2>
+            <p>
+              I'm open to AI/ML engineering, Python backend, Generative AI / RAG, and full-stack software development internships and entry-level opportunities.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:fazil231799@gmail.com" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>Email Me</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/mohamedfazilannoorbatcha"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                <span>Connect on LinkedIn ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <div>
+                <small>Email</small>
+                <a href="mailto:fazil231799@gmail.com">fazil231799@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="fazil231799@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <small>Phone</small>
+                <a href="tel:+917010536442">+91 7010536442</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+91 7010536442" aria-label="Copy phone number">Copy</button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <small>LinkedIn</small>
+                <a href="https://www.linkedin.com/in/mohamedfazilannoorbatcha" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohamedfazilannoorbatcha</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="https://www.linkedin.com/in/mohamedfazilannoorbatcha" aria-label="Copy LinkedIn URL">Copy</button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <small>Location</small>
+                <span>Chennai, Tamil Nadu, India</span>
+              </div>
+              <span class="badge">UTC+5:30</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Mohamed Fazil Annoor Batcha</strong> · Built for University Placement &amp; Engineering Recruitment</p>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="#flagship">SecureRAG Lab</a>
+        <a href="#certificates">Credentials</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-indigo" id="modal-category">Project</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=2"></script>
+</body>
+</html>
+
